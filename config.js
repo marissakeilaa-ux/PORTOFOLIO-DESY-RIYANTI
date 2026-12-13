@@ -3,6 +3,6 @@
 // Jangan pernah memasukkan service_role key!
 
 window.SUPABASE_CONFIG = {
-  url: "MASUKKAN_SUPABASE_PROJECT_URL",
-  anonKey: "MASUKKAN_SUPABASE_ANON_PUBLIC_KEY"
+  url: "eresgdwtvggtbgbnlfqk",
+  anonKey: "sb_publishable_huduuuUz2LE4x__m9HjY3g_PeCzweWJ"
 };
