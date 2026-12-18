@@ -1,0 +1,251 @@
+{
+  "profile": {
+    "name": "Desy Riyanti",
+    "title": "Event Specialist",
+    "location": "Jakarta, Indonesia",
+    "tagline": "Event Specialist dengan pengalaman lebih dari 4 tahun di bidang MICE, menghubungkan perencanaan, tim, vendor, produksi, dan detail operasional untuk menghadirkan acara yang berkesan.",
+    "about": "Saya adalah profesional MICE (Meeting, Incentive, Convention, and Exhibition) dengan pengalaman lebih dari 4 tahun dalam penyelenggaraan acara berskala nasional. Berpengalaman sebagai Project Manager dan berbagai peran operasional event, mulai dari perencanaan, koordinasi tim dan vendor, logistik, produksi, hingga pelaksanaan. Saya terbiasa bekerja cepat, terorganisir, dan berorientasi pada kepuasan klien serta target acara."
+  },
+  "skills": {
+    "event": [
+      "Event Planning",
+      "Event Management",
+      "Event Production",
+      "Project Coordination",
+      "Vendor Negotiation",
+      "Logistics Management",
+      "Stakeholder Coordination",
+      "Registration & Participant Services"
+    ],
+    "tools": [
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Microsoft PowerPoint",
+      "Google Docs",
+      "Google Sheets",
+      "Google Drive",
+      "Google Calendar",
+      "Google Meet",
+      "Canva",
+      "Adobe Photoshop",
+      "Adobe Premiere Pro"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Politeknik Negeri Jakarta",
+      "program": "MICE (Meeting, Incentive, Convention, and Exhibition)",
+      "level": "Pendidikan tinggi"
+    },
+    {
+      "institution": "SMK Negeri 27 Jakarta",
+      "program": "Usaha Perjalanan Wisata",
+      "level": "Sekolah menengah kejuruan"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Staff Registrasi",
+      "event": "Penutupan Pelatihan Pendidikan Staff OJK – Karya Anak Bangsa",
+      "year": "2022",
+      "description": "Mengelola registrasi dan memastikan kelengkapan administrasi peserta pada acara penutupan Program Pendidikan Batch 6 kandidat staff OJK.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Staff Administrasi",
+      "event": "Bimbingan Teknis UMKM – Kementerian Perindustrian",
+      "year": "2023",
+      "description": "Mengelola registrasi dan administrasi serta memfasilitasi lebih dari 200 peserta.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Staff Event",
+      "event": "MAKAFEST – NESVARA Event Organizer",
+      "year": "2024",
+      "description": "Mendukung layanan F&B dan koordinasi tim untuk kelancaran operasional acara internal Maka Group.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Logistik",
+      "event": "Singkat Berbudaya 2.0",
+      "year": "2024",
+      "description": "Mengelola inventaris, pengadaan, dan distribusi perlengkapan untuk seluruh divisi acara.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Talent",
+      "event": "NUSAMICE",
+      "year": "2025",
+      "description": "Mengelola rekrutmen talent, jadwal latihan, dan koordinasi teknis penampilan.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Produksi & PIC Runner",
+      "event": "Urban Lokaria",
+      "year": "2025",
+      "description": "Memimpin kebutuhan teknis produksi, layout, panggung, peralatan, vendor, dan komunikasi antar divisi.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "AMINEF Fullbright",
+      "year": "2025",
+      "description": "Merencanakan dan mengeksekusi kegiatan, mengawasi tim lintas divisi, mengelola multicam, stakeholder, dan laporan akhir.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Richeese Fire Chicken Challenge",
+      "year": "2025",
+      "description": "Memimpin perencanaan, mengoordinasikan EO lokal, divisi acara, vendor, dan brand untuk mencapai target dan timeline.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Peserta & PIC Logistik",
+      "event": "INNOVILAGUE",
+      "year": "2025",
+      "description": "Mengelola registrasi, komunikasi, kebutuhan peserta, inventaris, dan distribusi perlengkapan.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "LIVE UI DIRBT Science Techno Park",
+      "year": "2025",
+      "description": "Memimpin live event dan koordinasi tim produksi, kreatif, serta teknis sesuai rundown.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Logistik",
+      "event": "Merdeka dalam Berkarya",
+      "year": "2025",
+      "description": "Mengelola inventaris, distribusi perlengkapan, serta koordinasi dengan tim produksi dan vendor.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Staff F&B",
+      "event": "MAKAFEST 2025",
+      "year": "2025",
+      "description": "Mendukung persiapan dan layanan makanan-minuman serta koordinasi operasional acara internal Maka Group.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "PIC Logistik",
+      "event": "Disperindag Bangli Trade Expo Indonesia (TEI)",
+      "year": "2025",
+      "description": "Mengelola logistik booth dari persiapan hingga pembongkaran, inventaris, dan penempatan sesuai layout.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager Dokumentasi",
+      "event": "ASAC by ACG School",
+      "year": "2025",
+      "description": "Merencanakan dokumentasi foto-video, pembagian tugas tim, koordinasi kebutuhan konten, dan standar kualitas.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Staff Registrasi",
+      "event": "LPS Research Fair",
+      "year": "2025",
+      "description": "Mengelola registrasi, verifikasi data peserta, distribusi perlengkapan, dan alur kedatangan.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Liaison Officer",
+      "event": "POPNAS dan PEPARPENAS",
+      "year": "2025",
+      "description": "Menjadi penghubung panitia dengan atlet dan ofisial, mendampingi delegasi, serta mengoordinasikan kebutuhan dan jadwal.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Crew Stage",
+      "event": "TRIVE",
+      "year": "2025",
+      "description": "Menyiapkan panggung dan properti, berkoordinasi dengan produksi, talent, teknisi, serta mendukung pergantian segmen.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Jagoan Pariwisata Tiket.com",
+      "year": "2025",
+      "description": "Mengelola program, timeline, pembagian tugas, stakeholder, monitoring, dan evaluasi.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Booth Activation COOCA x MINISOO – Electronic City",
+      "year": "2025",
+      "description": "Mengoordinasikan booth activation, timeline, konsep, kebutuhan teknis, brand, tenant, dan operasional booth.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Signing Ceremony PT Garuda Yamato Steel",
+      "year": "2025",
+      "description": "Mengelola acara signing ceremony, rundown, koordinasi klien-vendor-produksi, protokoler, dan evaluasi.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Officer",
+      "event": "Booth GAC AION – IIMS",
+      "year": "2026",
+      "description": "Mengoordinasikan operasional booth GAC AION, timeline, kesiapan teknis, klien, vendor, dan tim operasional.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Booth Tiket.com – Djarum Fair Kudus",
+      "year": "2026",
+      "description": "Memimpin operasional booth, timeline, logistik, tim, vendor, promosi, pengalaman pengunjung, dan evaluasi.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Manager",
+      "event": "Opening Ceremony Office Semarang – Tiket.com",
+      "year": "2026",
+      "description": "Memimpin persiapan dan pelaksanaan opening ceremony serta koordinasi klien, vendor, dan tim pelaksana.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Creative Multimedia Director",
+      "event": "Kick Off HUT 131 BRI",
+      "year": "2026",
+      "description": "Mengembangkan konsep kreatif dan visual identity, mengarahkan video opening, motion graphic, LED content, dan visual effects.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Creative Multimedia Director",
+      "event": "3 Decades of Nawakara",
+      "year": "2026",
+      "description": "Mengarahkan konsep dan pelaksanaan kreatif multimedia, koordinasi stakeholder, tim kreatif, produksi, dan teknis.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Officer Streaming",
+      "event": "Tourism Outlook Tiket.com",
+      "year": "2026",
+      "description": "Mengoordinasikan persiapan live streaming, tim produksi dan teknis, serta memantau kualitas siaran.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Liaison Officer",
+      "event": "Sarasehan HUT BP Jamsostek ke-49",
+      "year": "2026",
+      "description": "Menjadi penghubung panitia dan tamu undangan, mengoordinasikan kebutuhan dan memastikan alur sesuai rundown.",
+      "type": "MICE / EVENT"
+    },
+    {
+      "role": "Project Officer",
+      "event": "Jagoan Pariwisata",
+      "year": "2026",
+      "description": "Mengoordinasikan perencanaan proyek, komunikasi mitra dan stakeholder, serta monitoring timeline dan target.",
+      "type": "MICE / EVENT"
+    }
+  ],
+  "projects": [],
+  "gallery": [],
+  "contact": {
+    "phone": "085871930978",
+    "email": "desyriyanti9099@gmail.com",
+    "linkedin": "https://linkedin.com/in/desyriyan"
+  }
+}
