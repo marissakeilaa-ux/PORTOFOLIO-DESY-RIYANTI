@@ -82,4 +82,4 @@ using (bucket_id = 'portfolio-media' and public.is_portfolio_admin());
 
 -- After creating your first user in Authentication > Users, run:
 -- insert into public.portfolio_admins (user_id)
--- values ('PASTE_AUTH_USER_UUID_HERE');
+-- values ('efea01b4-3682-4d0f-ae42-918795f84f93');
